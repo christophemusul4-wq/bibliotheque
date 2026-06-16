@@ -1,0 +1,11 @@
+# Donnees locales de l'application
+/data/*.json
+
+# Archives generees
+*.zip
+
+# Fichiers systeme / editeur
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

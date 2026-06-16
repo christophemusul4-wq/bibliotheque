@@ -1,0 +1,6 @@
+DirectoryIndex index.php
+Options -Indexes
+
+<FilesMatch "\.(json|txt|log)$">
+    Require all denied
+</FilesMatch>
